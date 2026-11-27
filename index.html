@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تحدي الذكاء</title>
+
+<style>
+body {
+  background: #e8f0ff;
+  font-family: Arial;
+  text-align: center;
+  padding: 30px;
+}
+
+.box {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  max-width: 400px;
+  margin: auto;
+}
+
+h1 { color: blue; }
+
+input {
+  padding: 12px;
+  font-size: 18px;
+  width: 80%;
+}
+
+button {
+  background: blue;
+  color: white;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 8px;
+  margin-top: 15px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="box">
+
+<h1>🧠 تحدي الذكاء</h1>
+
+<h3>حل هذا اللغز!</h3>
+
+<p>شيء كلما أخذت منه كبر، فما هو؟</p>
+
+<input id="answer" placeholder="اكتب إجابتك">
+
+<br>
+
+<button onclick="check()">تحقق من الإجابة</button>
+
+<p id="result"></p>
+
+</div>
+
+<script>
+function check() {
+  let answer = document.getElementById("answer").value;
+
+  if (answer.trim() === "الحفرة") {
+    document.getElementById("result").innerHTML =
+    "أحسنت! إجابة صحيحة 🎉";
+  } else {
+    document.getElementById("result").innerHTML =
+    "حاول مرة أخرى!";
+  }
+}
+</script>
+
+</body>
+</html>
